@@ -1,0 +1,101 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://tela_inicial.gd" id="1_tela"]
+[ext_resource type="Texture2D" uid="uid://jpfu86s6486j" path="res://img/cyberpunk-street.png" id="2_fundo"]
+[ext_resource type="Texture2D" path="res://img/logo.png" id="logo_tex"]
+[ext_resource type="AudioStream" uid="uid://d31mj3fvxhplo" path="res://audio/DavidKBD - Pink Bloom Pack - 09 - Lightyear City.ogg" id="3_musica"]
+[ext_resource type="Texture2D" path="res://img/botoes/iniciar_normal.png" id="iniciar_normal"]
+[ext_resource type="Texture2D" path="res://img/botoes/iniciar_hover.png" id="iniciar_hover"]
+[ext_resource type="Texture2D" path="res://img/botoes/iniciar_pressed.png" id="iniciar_pressed"]
+[ext_resource type="Texture2D" path="res://img/botoes/comandos_normal.png" id="comandos_normal"]
+[ext_resource type="Texture2D" path="res://img/botoes/comandos_hover.png" id="comandos_hover"]
+[ext_resource type="Texture2D" path="res://img/botoes/comandos_pressed.png" id="comandos_pressed"]
+[ext_resource type="Texture2D" path="res://img/botoes/configuracoes_normal.png" id="configuracoes_normal"]
+[ext_resource type="Texture2D" path="res://img/botoes/configuracoes_hover.png" id="configuracoes_hover"]
+[ext_resource type="Texture2D" path="res://img/botoes/configuracoes_pressed.png" id="configuracoes_pressed"]
+[ext_resource type="Texture2D" path="res://img/botoes/creditos_normal.png" id="creditos_normal"]
+[ext_resource type="Texture2D" path="res://img/botoes/creditos_hover.png" id="creditos_hover"]
+[ext_resource type="Texture2D" path="res://img/botoes/creditos_pressed.png" id="creditos_pressed"]
+
+[sub_resource type="Theme" id="Theme_menu"]
+default_font_size = 8
+
+[node name="TelaInicial" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_menu")
+script = ExtResource("1_tela")
+musica_menu = ExtResource("3_musica")
+
+[node name="Fundo" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fundo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Logo" type="TextureRect" parent="CenterContainer/VBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("logo_tex")
+stretch_mode = 2
+
+[node name="Espaco" type="Control" parent="CenterContainer/VBox"]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="Iniciar" type="TextureButton" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("iniciar_normal")
+texture_pressed = ExtResource("iniciar_pressed")
+texture_hover = ExtResource("iniciar_hover")
+texture_focused = ExtResource("iniciar_hover")
+
+[node name="Comandos" type="TextureButton" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("comandos_normal")
+texture_pressed = ExtResource("comandos_pressed")
+texture_hover = ExtResource("comandos_hover")
+texture_focused = ExtResource("comandos_hover")
+
+[node name="Configuracoes" type="TextureButton" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("configuracoes_normal")
+texture_pressed = ExtResource("configuracoes_pressed")
+texture_hover = ExtResource("configuracoes_hover")
+texture_focused = ExtResource("configuracoes_hover")
+
+[node name="Creditos" type="TextureButton" parent="CenterContainer/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("creditos_normal")
+texture_pressed = ExtResource("creditos_pressed")
+texture_hover = ExtResource("creditos_hover")
+texture_focused = ExtResource("creditos_hover")

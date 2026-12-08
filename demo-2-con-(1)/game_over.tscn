@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://pcoqf7kmxtic"]
+
+[ext_resource type="Script" uid="uid://dnpnu6mvuemr8" path="res://tela_final.gd" id="1_y26ei"]
+[ext_resource type="AudioStream" uid="uid://b8lbysh27ap60" path="res://audio/DavidKBD - Pink Bloom Pack - 05 - Western Cyberhorse.ogg" id="2_8u835"]
+[ext_resource type="Texture2D" uid="uid://jpfu86s6486j" path="res://img/cyberpunk-street.png" id="2_ccer4"]
+[ext_resource type="AudioStream" uid="uid://pjk2bm0e8lca" path="res://audio/DavidKBD - Pink Bloom Pack - 08 - Lost Spaceship_s Signal.ogg" id="3_ftari"]
+
+[sub_resource type="SystemFont" id="SystemFont_invdk"]
+font_names = PackedStringArray("Arial", "DejaVu Sans")
+disable_embedded_bitmaps = false
+
+[sub_resource type="Theme" id="Theme_14ec6"]
+default_font = SubResource("SystemFont_invdk")
+default_font_size = 12
+
+[node name="TelaFinal" type="Control" unique_id=597256917]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_14ec6")
+script = ExtResource("1_y26ei")
+musica_vitoria = ExtResource("2_8u835")
+musica_game_over = ExtResource("3_ftari")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=1635023371]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ccer4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="." unique_id=1173633791]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 61.0
+offset_right = 309.0
+offset_bottom = 137.0
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+
+[node name="BotaoReiniciar" type="Button" parent="." unique_id=162252509]
+layout_mode = 0
+offset_left = 135.0
+offset_top = 155.0
+offset_right = 175.0
+offset_bottom = 175.0
+theme_override_font_sizes/font_size = 8
+text = "REINICIAR"

@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dpfgqt0tuofkl"]
+
+[ext_resource type="Script" uid="uid://dypp4rf7igk0d" path="res://creditos.gd" id="1_7flbs"]
+[ext_resource type="Texture2D" uid="uid://jpfu86s6486j" path="res://img/cyberpunk-street.png" id="1_ilafw"]
+[ext_resource type="AudioStream" uid="uid://d31mj3fvxhplo" path="res://audio/DavidKBD - Pink Bloom Pack - 09 - Lightyear City.ogg" id="2_alf7g"]
+
+[sub_resource type="Theme" id="Theme_alf7g"]
+default_font_size = 8
+
+[node name="Control" type="Control" unique_id=1542598134]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_alf7g")
+script = ExtResource("1_7flbs")
+musica_menu = ExtResource("2_alf7g")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=378535961]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ilafw")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Creditos" type="Label" parent="." unique_id=411861897]
+custom_minimum_size = Vector2(280, 80)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 12.0
+offset_right = 316.0
+offset_bottom = 145.0
+theme_override_font_sizes/font_size = 9
+autowrap_mode = 2
+
+[node name="Voltar" type="Button" parent="." unique_id=1540198337]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 135.0
+offset_top = 155.0
+offset_right = 180.0
+offset_bottom = 175.0
+theme_override_font_sizes/font_size = 8
+text = "VOLTAR"
+
+[node name="Label" type="Label" parent="." unique_id=209424920]
+layout_mode = 0
+offset_left = 125.0
+offset_top = 3.0
+offset_right = 192.0
+offset_bottom = 15.0
+text = "CREDITOS"
+horizontal_alignment = 1

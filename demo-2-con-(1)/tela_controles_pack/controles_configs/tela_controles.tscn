@@ -1,0 +1,211 @@
+[gd_scene format=3 uid="uid://dfu1lig0e7qww"]
+
+[ext_resource type="Script" uid="uid://36ck1kon2tqn" path="res://tela_controles.gd" id="1_ctrl"]
+[ext_resource type="Texture2D" uid="uid://jpfu86s6486j" path="res://img/cyberpunk-street.png" id="2_fundo"]
+[ext_resource type="Texture2D" uid="uid://bs75y2k7e2iit" path="res://tela_controles_pack/img/controles/tecla_w.png" id="3_tsqq0"]
+[ext_resource type="Texture2D" uid="uid://byiw8rc8hpfw7" path="res://tela_controles_pack/img/controles/tecla_a.png" id="4_udlvp"]
+[ext_resource type="Texture2D" uid="uid://dih37qpts6u3h" path="res://tela_controles_pack/img/controles/tecla_d.png" id="5_8tth0"]
+[ext_resource type="Texture2D" uid="uid://dkx7l85xlkll4" path="res://tela_controles_pack/img/controles/tecla_espaco.png" id="6_8gbk0"]
+[ext_resource type="Texture2D" uid="uid://cuejbex3cv3i" path="res://tela_controles_pack/img/controles/tecla_s.png" id="7_w6d8f"]
+[ext_resource type="Texture2D" uid="uid://c4hggnxpmthks" path="res://tela_controles_pack/img/controles/tecla_l.png" id="8_4a10m"]
+[ext_resource type="Texture2D" uid="uid://b4hlmyxai5qos" path="res://tela_controles_pack/img/controles/tecla_x.png" id="9_yqajr"]
+[ext_resource type="Texture2D" uid="uid://b7jbbi2rltg2x" path="res://tela_controles_pack/img/controles/tecla_f.png" id="10_khuqd"]
+[ext_resource type="Texture2D" uid="uid://cbgy6s71covh5" path="res://tela_controles_pack/img/controles/mouse_esquerdo.png" id="11_j3v0u"]
+[ext_resource type="Texture2D" uid="uid://tctnsv0xujut" path="res://tela_controles_pack/img/controles/seta_voltar.png" id="12_7b1mh"]
+
+[sub_resource type="Theme" id="Theme_ctrl"]
+default_font_size = 8
+
+[node name="TelaControles" type="Control" unique_id=299657780]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ctrl")
+script = ExtResource("1_ctrl")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=110117963]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fundo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Escurecer" type="ColorRect" parent="." unique_id=1245938175]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Titulo" type="Label" parent="." unique_id=1466947579]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 4.0
+offset_bottom = 16.0
+grow_horizontal = 2
+text = "CONTROLES"
+horizontal_alignment = 1
+
+[node name="Centro" type="CenterContainer" parent="." unique_id=1726274948]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 20.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Linhas" type="VBoxContainer" parent="Centro" unique_id=1632441447]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="LinhaAndar" type="HBoxContainer" parent="Centro/Linhas" unique_id=498616594]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Rotulo" type="Label" parent="Centro/Linhas/LinhaAndar" unique_id=1912158158]
+custom_minimum_size = Vector2(72, 16)
+layout_mode = 2
+text = "ANDAR"
+vertical_alignment = 1
+
+[node name="TeclaA" type="TextureRect" parent="Centro/Linhas/LinhaAndar" unique_id=580543210]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TeclaD" type="TextureRect" parent="Centro/Linhas/LinhaAndar" unique_id=49074593]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="LinhaPular" type="HBoxContainer" parent="Centro/Linhas" unique_id=429384017]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Rotulo" type="Label" parent="Centro/Linhas/LinhaPular" unique_id=2100530179]
+custom_minimum_size = Vector2(72, 16)
+layout_mode = 2
+text = "PULAR"
+vertical_alignment = 1
+
+[node name="TeclaW" type="TextureRect" parent="Centro/Linhas/LinhaPular" unique_id=859173885]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TeclaEspaco" type="TextureRect" parent="Centro/Linhas/LinhaPular" unique_id=1797819892]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="LinhaAgachar" type="HBoxContainer" parent="Centro/Linhas" unique_id=45039003]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Rotulo" type="Label" parent="Centro/Linhas/LinhaAgachar" unique_id=1846928230]
+custom_minimum_size = Vector2(72, 16)
+layout_mode = 2
+text = "AGACHAR"
+vertical_alignment = 1
+
+[node name="TeclaS" type="TextureRect" parent="Centro/Linhas/LinhaAgachar" unique_id=415443008]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="LinhaAtirar" type="HBoxContainer" parent="Centro/Linhas" unique_id=356850544]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Rotulo" type="Label" parent="Centro/Linhas/LinhaAtirar" unique_id=1425979470]
+custom_minimum_size = Vector2(72, 16)
+layout_mode = 2
+text = "ATIRAR"
+vertical_alignment = 1
+
+[node name="Mouse" type="TextureRect" parent="Centro/Linhas/LinhaAtirar" unique_id=1223236625]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TeclaL" type="TextureRect" parent="Centro/Linhas/LinhaAtirar" unique_id=2075661136]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TeclaX" type="TextureRect" parent="Centro/Linhas/LinhaAtirar" unique_id=1063911295]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="TeclaF" type="TextureRect" parent="Centro/Linhas/LinhaAtirar" unique_id=1030540218]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="Nota" type="Label" parent="Centro/Linhas" unique_id=1701527421]
+layout_mode = 2
+theme_override_font_sizes/font_size = 7
+text = "Segure o mouse 0,5s e solte: tiro carregado"
+horizontal_alignment = 1
+
+[node name="Voltar" type="TextureButton" parent="." unique_id=314107120]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 8.0
+offset_top = 154.0
+offset_right = 32.0
+offset_bottom = 170.0
+
+[node name="RotuloVoltar" type="Label" parent="." unique_id=1874156435]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 154.0
+offset_right = 120.0
+offset_bottom = 170.0
+text = "VOLTAR (ESC)"
+vertical_alignment = 1
+
+[node name="TeclaW" type="Sprite2D" parent="." unique_id=1099855817]
+position = Vector2(70, 64)
+texture = ExtResource("3_tsqq0")
+
+[node name="TeclaA" type="Sprite2D" parent="." unique_id=505163308]
+position = Vector2(43, 41)
+texture = ExtResource("4_udlvp")
+
+[node name="TeclaD" type="Sprite2D" parent="." unique_id=948636292]
+position = Vector2(67, 41)
+texture = ExtResource("5_8tth0")
+
+[node name="TeclaEspaco" type="Sprite2D" parent="." unique_id=589931381]
+position = Vector2(38, 64)
+texture = ExtResource("6_8gbk0")
+
+[node name="TeclaS" type="Sprite2D" parent="." unique_id=1162279556]
+position = Vector2(73, 85)
+texture = ExtResource("7_w6d8f")
+
+[node name="TeclaL" type="Sprite2D" parent="." unique_id=181485551]
+position = Vector2(73, 106)
+texture = ExtResource("8_4a10m")
+
+[node name="TeclaX" type="Sprite2D" parent="." unique_id=785427475]
+position = Vector2(51, 105)
+texture = ExtResource("9_yqajr")
+
+[node name="TeclaF" type="Sprite2D" parent="." unique_id=1940495909]
+position = Vector2(29, 104)
+texture = ExtResource("10_khuqd")
+
+[node name="MouseEsquerdo" type="Sprite2D" parent="." unique_id=2124621815]
+position = Vector2(73, 129)
+texture = ExtResource("11_j3v0u")
+
+[node name="SetaVoltar" type="Sprite2D" parent="." unique_id=1634590650]
+position = Vector2(23, 161)
+texture = ExtResource("12_7b1mh")

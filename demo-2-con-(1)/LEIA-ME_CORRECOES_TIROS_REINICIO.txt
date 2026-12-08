@@ -1,0 +1,26 @@
+CORRECOES DO JOGO - 07/12/2026
+
+1. Reiniciar/voltar:
+   Os botoes de reiniciar nas telas de derrota e vitoria voltam para
+   a fase inicial real: res://fase_0.tscn. O mesmo foi corrigido nos
+   scripts de configuracoes e creditos.
+
+2. Disparo e animacao:
+   Ao segurar o botao de tiro, o jogador aponta a arma.
+   Ao soltar, a pose de disparo permanece visivel por 0,38 segundo.
+   Ela tem prioridade sobre correr e pular. Ao agachar, o personagem
+   usa a pose agachada que ja inclui a arma apontada.
+   OBS: O sprite original da animacao 'atirar' possui apenas 1 quadro.
+
+3. Supertiro:
+   Segurar o clique esquerdo por pelo menos 1,5 segundo e soltar.
+   Clique curto dispara o tiro normal. Antes o limite era 0,5 segundo.
+   O valor pode ser editado no Inspector do Player, no campo
+   'Tempo Para Carregar'.
+
+4. Controles anteriores mantidos:
+   A/D = andar; W ou Espaco = pular; S = agachar; mouse esquerdo = atirar.
+   Setas e teclas alternativas continuam disponiveis.
+
+Verificacoes: cenas e assets conferidos e integridade do ZIP verificada.
+O jogo nao foi executado no motor Godot neste ambiente.

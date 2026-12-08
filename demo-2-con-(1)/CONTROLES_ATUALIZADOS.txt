@@ -1,0 +1,15 @@
+CONTROLES - demo_2
+
+A - andar para a esquerda
+D - andar para a direita
+W ou ESPACO - pular
+S (segurar) - agachar
+BOTAO ESQUERDO DO MOUSE - atirar ao soltar o botao
+BOTAO ESQUERDO DO MOUSE (segurar por 0,5 s e soltar) - tiro carregado
+
+As setas do teclado tambem continuam funcionando para andar.
+Os atalhos antigos de tiro (F, X, L) foram preservados.
+
+A animacao "agachado" agora e executada quando S e segurado no chao.
+Enquanto agachado, o personagem fica parado e o hitbox/colisor acompanha
+sua postura. Ele nao levanta enquanto houver um obstaculo sobre a cabeca.

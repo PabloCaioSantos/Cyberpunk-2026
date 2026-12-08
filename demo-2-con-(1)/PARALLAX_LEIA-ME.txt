@@ -1,0 +1,29 @@
+PARALLAX ADICIONADO - GODOT 4
+===========================
+
+Abra a pasta deste projeto no Godot e rode normalmente (F6 na cena ou F5 no jogo).
+
+FASE 0: fase_0.tscn
+- Novo node: ParallaxFundo (Parallax2D)
+- Filho Fundo (Sprite2D), imagem original preservada.
+- Scroll Scale = (0.65, 1). Mude o primeiro valor para 0.3 se quiser um fundo mais lento.
+- Repeat Size = (832, 0); Repeat Times = 2 para cobrir as bordas.
+- TileMap, jogador, itens e colisoes nao foram modificados.
+
+FASE 1: fase_1.tscn
+- Novo node: ParallaxCidade (Parallax2D)
+- Filho CidadeDistante (Sprite2D), usa a textura PNG/back.png, que ja existia.
+- Scroll Scale = (0.35, 1). Quanto menor o valor X, mais distante parece a cidade.
+- Fundo usa a nova imagem fase_1_parallax_frente.png, criada da imagem original.
+- Somente os pixels de cidade que podiam ser identificados exatamente nos vãos
+  do corredor foram tornados transparentes, para exibir a cidade em movimento.
+- Arquivo fase_1.png original preservado como copia de seguranca.
+- Boss, scripts, colisores e o chao continuam na posicao original.
+
+RESTAURAR:
+- Na Fase 0, remova ParallaxFundo e mova Fundo como filho direto de Fase0.
+- Na Fase 1, remova ParallaxCidade e aponte Fundo para a imagem antiga fase_1.png.
+
+OBSERVACAO:
+- A cena 1 usa uma composicao original em uma imagem so, portanto o parallax
+  so aparece pela janela que revela a cidade. Todo o resto fica estatico.
